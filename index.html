@@ -73,7 +73,31 @@
         .dot.active {
             background: #ffffff;
         }
+        
+        /* 轮播文字自适应大小 */
+.carousel-text h1 {
+  font-size: clamp(26px, 7vw, 56px);
+  margin: 0 0 8px;
+}
+.carousel-text p {
+  font-size: clamp(14px, 2.5vw, 20px);
+  margin: 0;
+}
 
+/* 手机适配：宽度 ≤768px */
+@media (max-width: 768px) {
+  .section {
+    min-height: 100svh;
+  }
+  .carousel-text {
+    bottom: 40px;
+    padding: 0 16px;
+  }
+  .carousel-dots {
+    bottom: 16px;
+  }
+}
+        
         /* ========== 第二、三屏 静态展示 ========== */
         .static-section {
             background: #f8f7f5;
